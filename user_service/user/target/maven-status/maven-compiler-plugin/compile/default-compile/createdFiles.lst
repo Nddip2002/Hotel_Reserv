@@ -1,0 +1,5 @@
+com\hotel_reservation\user\data\User.class
+com\hotel_reservation\user\UserApplication.class
+com\hotel_reservation\user\controller\UserController.class
+com\hotel_reservation\user\service\UserService.class
+com\hotel_reservation\user\data\UserRepository.class
