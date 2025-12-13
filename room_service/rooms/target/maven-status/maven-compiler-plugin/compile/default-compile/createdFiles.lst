@@ -1,0 +1,5 @@
+com\roomservice\rooms\data\RoomRepository.class
+com\roomservice\rooms\service\RoomService.class
+com\roomservice\rooms\controller\RoomController.class
+com\roomservice\rooms\RoomsApplication.class
+com\roomservice\rooms\data\Room.class
