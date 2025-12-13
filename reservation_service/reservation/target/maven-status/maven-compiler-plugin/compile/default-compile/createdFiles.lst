@@ -1,0 +1,6 @@
+com\reserv_service\reservation\data\ReservationRepository.class
+com\reserv_service\reservation\data\Reservation.class
+com\reserv_service\reservation\service\ReservationService.class
+com\reserv_service\reservation\controller\ReservationController.class
+com\reserv_service\reservation\service\ReservationService$RoomDTO.class
+com\reserv_service\reservation\ReservationApplication.class
