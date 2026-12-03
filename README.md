@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏨 Hotel Reservation System
+#  Hotel Reservation System
 
 ### Full-Stack Cloud-Native Microservices Platform for Modern Hospitality Management
 
@@ -26,7 +26,7 @@
 
 ---
 
-## 🌟 Overview
+##  Overview
 
 **Hotel Reservation System** delivers a seamless end-to-end digital hospitality experience—from browsing curated rooms and checking real-time date availability to completing checkout and managing hotel operations through a dedicated executive dashboard.
 
@@ -34,16 +34,16 @@ Designed around **microservices best practices**, each core business capability 
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
-### 🛎️ Guest Experience
+###  Guest Experience
 - **Interactive Showcase Landing Page** — Welcoming hero banner, value propositions, hospitality statistics, and interactive tabbed resort amenities (*Spa & Wellness, Modern Gym, Infinity Pool, Fine Dining*).
 - **Dynamic Room Catalog** — Browse available room categories with imagery, descriptions, and nightly rates fetched live through the API Gateway.
 - **Smart Booking Engine** — Automatic date-overlap validation prevents double bookings, verifies user and room records across services, and dynamically calculates stay duration (`nights`) and total pricing.
 - **Multi-Option Checkout Flow** — Streamlined payment experience supporting **Mastercard**, **Visa**, and **PayPal**, complete with trip summaries, duplicate-payment protection, and automatic booking confirmation.
 - **Personal Reservation Hub** — Dedicated `My Reservations` portal allowing guests to track booking statuses (`PENDING`, `CONFIRMED`, `COMPLETED`, `CANCELLED`) and complete pending payments in one click.
 
-### 🛡️ Role-Based Admin Control Center
+###  Role-Based Admin Control Center
 - **Live Executive Dashboard** — Real-time KPI cards displaying total registered users, room inventory, total reservations, and live status breakdowns (*Completed, Pending, Cancelled*).
 - **Room Inventory Management** — Full CRUD interface with modal forms, instant keyword filtering, pricing updates, image management, and room availability states (`available`, `unavailable`, `maintenance`).
 - **Reservation Operations** — Searchable booking ledger with inline editing for check-in/check-out dates, pricing adjustments, and lifecycle status transitions.
@@ -51,7 +51,7 @@ Designed around **microservices best practices**, each core business capability 
 
 ---
 
-## 🏗️ System Architecture
+##  System Architecture
 
 The platform implements the **API Gateway** and **Database-per-Service** patterns. All client traffic enters through **Spring Cloud Gateway** (`:8080`), which handles centralized CORS policies and path rewriting before routing requests to downstream services.
 
@@ -126,7 +126,7 @@ sequenceDiagram
 
 ---
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 | Layer | Technologies |
 | :--- | :--- |
@@ -138,7 +138,7 @@ sequenceDiagram
 
 ---
 
-## 🔌 Microservices & API Endpoints
+##  Microservices & API Endpoints
 
 ### Service Port & Routing Matrix
 
@@ -155,7 +155,7 @@ sequenceDiagram
 
 <br>
 
-#### 👤 User Service (`/api/users`)
+####  User Service (`/api/users`)
 | Method | Gateway Endpoint | Description |
 | :---: | :--- | :--- |
 | `POST` | `/api/users/register` | Register a new customer account |
@@ -166,7 +166,7 @@ sequenceDiagram
 | `PUT` | `/api/users/update/{id}` | Update user profile and role |
 | `DELETE` | `/api/users/delete/{id}` | Remove a user account |
 
-#### 🛏️ Room Service (`/api/rooms`)
+####  Room Service (`/api/rooms`)
 | Method | Gateway Endpoint | Description |
 | :---: | :--- | :--- |
 | `GET` | `/api/rooms/all` | List all hotel rooms |
@@ -175,7 +175,7 @@ sequenceDiagram
 | `PUT` | `/api/rooms/update/{id}` | Update room type, pricing, description, status, or images |
 | `DELETE` | `/api/rooms/delete/{id}` | Delete a room from inventory |
 
-#### 📅 Reservation Service (`/api/reservations`)
+####  Reservation Service (`/api/reservations`)
 | Method | Gateway Endpoint | Description |
 | :---: | :--- | :--- |
 | `POST` | `/api/reservations/create` | Validate availability, calculate total cost, and create booking |
@@ -187,7 +187,7 @@ sequenceDiagram
 | `PUT` | `/api/reservations/confirm/{id}` | Mark a reservation as `CONFIRMED` |
 | `DELETE` | `/api/reservations/delete/{id}` | Cancel/delete a reservation |
 
-#### 💳 Payment Service (`/api/payments`)
+####  Payment Service (`/api/payments`)
 | Method | Gateway Endpoint | Description |
 | :---: | :--- | :--- |
 | `POST` | `/api/payments/create` | Process reservation payment and trigger confirmation |
@@ -198,7 +198,7 @@ sequenceDiagram
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 Hotel_Reserv/
@@ -214,7 +214,7 @@ Hotel_Reserv/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 - **Java JDK 17+**
@@ -270,5 +270,5 @@ Open **`http://localhost:5173`** in your browser to explore the platform!
 ---
 
 <div align="center">
-  <b>Built with ☕ Java, 🌱 Spring Boot Microservices & ⚛️ React</b>
+  <b>Built with  Java,  Spring Boot Microservices &  React</b>
 </div>
