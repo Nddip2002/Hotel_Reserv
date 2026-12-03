@@ -57,22 +57,22 @@ The platform implements the **API Gateway** and **Database-per-Service** pattern
 
 ```mermaid
 flowchart TB
-    subgraph Client["💻 Frontend Layer"]
+    subgraph Client[" Frontend Layer"]
         UI["React SPA (React Router • Axios • Bootstrap 5) — :5173"]
     end
 
-    subgraph Edge["🌐 Edge & Routing Layer"]
+    subgraph Edge[" Edge & Routing Layer"]
         GW["API Gateway (Spring Cloud Gateway MVC) — :8080"]
     end
 
-    subgraph Services["⚙️ Core Domain Microservices"]
+    subgraph Services[" Core Domain Microservices"]
         US["User Service — :8081"]
         RS["Room Service — :8082"]
         RES["Reservation Service — :8083"]
         PS["Payment Service — :8084"]
     end
 
-    subgraph Data["🗄️ Isolated Persistence Layer (MySQL)"]
+    subgraph Data[" Isolated Persistence Layer (MySQL)"]
         DB_U[("user DB")]
         DB_R[("room DB")]
         DB_RES[("reservation DB")]
@@ -95,7 +95,7 @@ flowchart TB
     PS --> DB_P
 ```
 
-### 🔄 End-to-End Booking & Async Payment Workflow
+###  End-to-End Booking & Async Payment Workflow
 
 ```mermaid
 sequenceDiagram
@@ -151,7 +151,7 @@ sequenceDiagram
 | **Payment Service** | `8084` | `/api/payments/**` | `/payment/**` | `payment` | Checkout validation, duplicate guard & async confirmation |
 
 <details>
-<summary><b>📖 View Complete REST API Reference (via API Gateway <code>http://localhost:8080</code>)</b></summary>
+<summary><b> View Complete REST API Reference (via API Gateway <code>http://localhost:8080</code>)</b></summary>
 
 <br>
 
